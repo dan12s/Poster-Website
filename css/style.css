@@ -1,0 +1,77 @@
+body {
+    background-image: linear-gradient(to left, #d902ee, #ffd79d);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+.poster-container {
+    position: relative;
+    width: 1000px;
+    height: 600px;
+    background-color: #d18be9;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border-radius: 12px;
+
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+}
+
+.Title {
+    position: relative;
+    color: #1a1b41;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.2rem;
+    letter-spacing: 8px;
+    margin-bottom: 10px;
+}
+
+.quote {
+    position: relative;
+    text-align: center;
+    width: 80%;
+}
+
+.quote-text {
+    font-family: 'Syncopate', sans-serif;
+    font-size: 60px; 
+    color: #4800ffbb; 
+    line-height: 1.2;
+    font-weight: 700;
+    text-transform: uppercase;
+    mask-image: linear-gradient(to bottom, /* The mask-image and webkit-mask-image is the reason for the stencil effect */
+        rgb(207, 0, 0) 45%, 
+        transparent 45%, 
+        transparent 55%, 
+        rgb(255, 0, 0) 55%
+    );
+    -webkit-mask-image: linear-gradient(to bottom, 
+        rgb(255, 0, 0) 46%, 
+        transparent 48%, 
+        transparent 52%, 
+        rgb(255, 0, 0) 54%
+    );
+}
+
+.sub-text {
+    position: relative;
+    color: #1a1b41;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1rem;
+    letter-spacing: 5px;
+    margin-top: 40px;
+    font-weight: 900;
+}
+
+.bracket {
+    font-weight: 100;
+}
